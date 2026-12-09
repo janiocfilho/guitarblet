@@ -928,5 +928,11 @@
     "nome": "Seize The Day",
     "artista": "Avenged Sevenfold",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/avenged-sevenfold/a-little-piece-of-heaven",
+    "nome": "A Little Piece of Heaven",
+    "artista": "Avenged Sevenfold",
+    "categoria": "Rock/Metal"
   }
 ]

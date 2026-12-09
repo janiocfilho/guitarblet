@@ -922,5 +922,11 @@
     "nome": "Chopin Waltz Op64 No2",
     "artista": "Bumblefoot",
     "categoria": "Anime/Geek"
+  },
+  {
+    "pasta": "musicas/avenged-sevenfold/seize-the-day",
+    "nome": "Seize The Day",
+    "artista": "Avenged Sevenfold",
+    "categoria": "Rock/Metal"
   }
 ]

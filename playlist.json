@@ -940,5 +940,11 @@
     "nome": "Ultimo Romance",
     "artista": "Los Hermanos",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/the-strokes/reptilia",
+    "nome": "Reptilia",
+    "artista": "The Strokes",
+    "categoria": "Rock/Metal"
   }
 ]

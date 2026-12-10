@@ -970,5 +970,11 @@
     "nome": "A Flor",
     "artista": "Los Hermanos",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/buckethead/jordan",
+    "nome": "Jordan",
+    "artista": "Buckethead",
+    "categoria": "Rock/Metal"
   }
 ]

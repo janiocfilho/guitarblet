@@ -958,5 +958,11 @@
     "nome": "Heroes Of Our Time",
     "artista": "DragonForce",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/dragonforce/through-the-fire-and-flames",
+    "nome": "Through the Fire and Flames",
+    "artista": "DragonForce",
+    "categoria": "Rock/Metal"
   }
 ]

@@ -934,5 +934,11 @@
     "nome": "A Little Piece of Heaven",
     "artista": "Avenged Sevenfold",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/los-hermanos/ultimo-romance",
+    "nome": "Ultimo Romance",
+    "artista": "Los Hermanos",
+    "categoria": "Rock/Metal"
   }
 ]

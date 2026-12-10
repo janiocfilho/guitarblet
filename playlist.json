@@ -946,5 +946,11 @@
     "nome": "Reptilia",
     "artista": "The Strokes",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/the-strokes/hard-to-explain",
+    "nome": "Hard To Explain",
+    "artista": "The Strokes",
+    "categoria": "Rock/Metal"
   }
 ]

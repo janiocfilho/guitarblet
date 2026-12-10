@@ -952,5 +952,11 @@
     "nome": "Hard To Explain",
     "artista": "The Strokes",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/dragonforce/heroes-of-our-time",
+    "nome": "Heroes Of Our Time",
+    "artista": "DragonForce",
+    "categoria": "Rock/Metal"
   }
 ]

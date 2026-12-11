@@ -1042,5 +1042,11 @@
     "nome": "DDU-DU DDU-DU",
     "artista": "BLACKPINK",
     "categoria": "KPOP"
+  },
+  {
+    "pasta": "musicas/lisa-from-blackpink/lalisa",
+    "nome": "LALISA",
+    "artista": "LISA from BLACKPINK",
+    "categoria": "KPOP"
   }
 ]

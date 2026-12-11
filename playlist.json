@@ -1006,5 +1006,11 @@
     "nome": "Bad Boy",
     "artista": "Red Velvet",
     "categoria": "KPOP"
+  },
+  {
+    "pasta": "musicas/blackpink/how-you-like-that-jp-ver",
+    "nome": "How You Like That JP Ver.",
+    "artista": "BLACKPINK",
+    "categoria": "KPOP"
   }
 ]

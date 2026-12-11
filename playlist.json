@@ -994,5 +994,11 @@
     "nome": "I CANT STOP ME",
     "artista": "TWICE",
     "categoria": "KPOP"
+  },
+  {
+    "pasta": "musicas/twice/alcohol-free",
+    "nome": "Alcohol-Free",
+    "artista": "TWICE",
+    "categoria": "KPOP"
   }
 ]

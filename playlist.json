@@ -1030,5 +1030,11 @@
     "nome": "MONEY",
     "artista": "LISA from BLACKPINK",
     "categoria": "KPOP"
+  },
+  {
+    "pasta": "musicas/blackpink/ice-cream-with-selena-gomez",
+    "nome": "Ice Cream with Selena Gomez",
+    "artista": "BLACKPINK",
+    "categoria": "KPOP"
   }
 ]

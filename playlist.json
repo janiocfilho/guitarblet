@@ -1084,5 +1084,11 @@
     "nome": "Radio/Video",
     "artista": "System of a Down",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/queen/bohemian-rhapsody",
+    "nome": "Bohemian Rhapsody",
+    "artista": "Queen",
+    "categoria": "Rock/Metal"
   }
 ]

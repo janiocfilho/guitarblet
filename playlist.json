@@ -1054,5 +1054,11 @@
     "nome": "STAY",
     "artista": "BLACKPINK",
     "categoria": "KPOP"
+  },
+  {
+    "pasta": "musicas/blackpink/lovesick-girls",
+    "nome": "Lovesick Girls",
+    "artista": "BLACKPINK",
+    "categoria": "KPOP"
   }
 ]

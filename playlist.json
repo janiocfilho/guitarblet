@@ -1048,5 +1048,11 @@
     "nome": "LALISA",
     "artista": "LISA from BLACKPINK",
     "categoria": "KPOP"
+  },
+  {
+    "pasta": "musicas/blackpink/stay",
+    "nome": "STAY",
+    "artista": "BLACKPINK",
+    "categoria": "KPOP"
   }
 ]

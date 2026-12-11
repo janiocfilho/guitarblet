@@ -1000,5 +1000,11 @@
     "nome": "Alcohol-Free",
     "artista": "TWICE",
     "categoria": "KPOP"
+  },
+  {
+    "pasta": "musicas/red-velvet/bad-boy",
+    "nome": "Bad Boy",
+    "artista": "Red Velvet",
+    "categoria": "KPOP"
   }
 ]

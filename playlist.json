@@ -1072,5 +1072,11 @@
     "nome": "Kill This Love",
     "artista": "BLACKPINK",
     "categoria": "KPOP"
+  },
+  {
+    "pasta": "musicas/loona/hi-high",
+    "nome": "Hi High",
+    "artista": "LOONA",
+    "categoria": "KPOP"
   }
 ]

@@ -1066,5 +1066,11 @@
     "nome": "BOOMBAYAH",
     "artista": "BLACKPINK",
     "categoria": "KPOP"
+  },
+  {
+    "pasta": "musicas/blackpink/kill-this-love",
+    "nome": "Kill This Love",
+    "artista": "BLACKPINK",
+    "categoria": "KPOP"
   }
 ]

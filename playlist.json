@@ -1018,5 +1018,11 @@
     "nome": "toxic till the end",
     "artista": "ROSE from BLACKPINK",
     "categoria": "KPOP"
+  },
+  {
+    "pasta": "musicas/blackpink/so-hot-theblacklabel-remix",
+    "nome": "SO HOT THEBLACKLABEL Remix",
+    "artista": "BLACKPINK",
+    "categoria": "KPOP"
   }
 ]

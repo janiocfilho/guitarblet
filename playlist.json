@@ -1090,5 +1090,11 @@
     "nome": "Bohemian Rhapsody",
     "artista": "Queen",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/black-sabbath-wavegroup/war-pigs",
+    "nome": "War Pigs",
+    "artista": "Black Sabbath WaveGroup",
+    "categoria": "Rock/Metal"
   }
 ]

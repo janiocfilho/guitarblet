@@ -1102,5 +1102,11 @@
     "nome": "Beauty and a Beat",
     "artista": "Justin Bieber",
     "categoria": "Pop/Rap"
+  },
+  {
+    "pasta": "musicas/justin-bieber/baby",
+    "nome": "Baby",
+    "artista": "Justin Bieber",
+    "categoria": "Pop/Rap"
   }
 ]

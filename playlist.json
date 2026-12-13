@@ -1114,5 +1114,11 @@
     "nome": "One Last Time",
     "artista": "The Plot In You",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/eminem/mockingbird",
+    "nome": "Mockingbird",
+    "artista": "Eminem",
+    "categoria": "Pop/Rap"
   }
 ]

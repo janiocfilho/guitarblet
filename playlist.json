@@ -1120,5 +1120,11 @@
     "nome": "Mockingbird",
     "artista": "Eminem",
     "categoria": "Pop/Rap"
+  },
+  {
+    "pasta": "musicas/the-raconteurs/steady-as-she-goes",
+    "nome": "Steady As She Goes",
+    "artista": "The Raconteurs",
+    "categoria": "Rock/Metal"
   }
 ]

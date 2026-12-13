@@ -1096,5 +1096,11 @@
     "nome": "War Pigs",
     "artista": "Black Sabbath",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/justin-bieber/beauty-and-a-beat",
+    "nome": "Beauty and a Beat",
+    "artista": "Justin Bieber",
+    "categoria": "Pop/Rap"
   }
 ]

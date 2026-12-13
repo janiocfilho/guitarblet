@@ -1108,5 +1108,11 @@
     "nome": "Baby",
     "artista": "Justin Bieber",
     "categoria": "Pop/Rap"
+  },
+  {
+    "pasta": "musicas/the-plot-in-you/one-last-time",
+    "nome": "One Last Time",
+    "artista": "The Plot In You",
+    "categoria": "Rock/Metal"
   }
 ]

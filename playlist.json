@@ -1156,5 +1156,11 @@
     "nome": "Brianstorm",
     "artista": "Arctic Monkeys",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/arctic-monkeys/crying-lightning",
+    "nome": "Crying Lightning",
+    "artista": "Arctic Monkeys",
+    "categoria": "Rock/Metal"
   }
 ]

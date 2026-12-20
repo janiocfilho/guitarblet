@@ -1162,5 +1162,11 @@
     "nome": "Crying Lightning",
     "artista": "Arctic Monkeys",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/avenged-sevenfold/avenged-sevenfold-solo-medley",
+    "nome": "Avenged Sevenfold Solo Medley",
+    "artista": "Avenged Sevenfold",
+    "categoria": "Rock/Metal"
   }
 ]

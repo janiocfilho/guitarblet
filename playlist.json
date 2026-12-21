@@ -1168,5 +1168,11 @@
     "nome": "Avenged Sevenfold Solo Medley",
     "artista": "Avenged Sevenfold",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/o-grilo/serenata-existencialista",
+    "nome": "Serenata Existencialista",
+    "artista": "O Grilo",
+    "categoria": "Rock/Metal"
   }
 ]

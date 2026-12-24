@@ -1186,5 +1186,11 @@
     "nome": "The Ballad of Buck Ravers",
     "artista": "SAMURAI",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/avenged-sevenfold/sunny-disposition",
+    "nome": "Sunny Disposition",
+    "artista": "Avenged Sevenfold",
+    "categoria": "Rock/Metal"
   }
 ]

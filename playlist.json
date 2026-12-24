@@ -1264,5 +1264,11 @@
     "nome": "Come As You Are",
     "artista": "Nirvana",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/nirvana/in-bloom",
+    "nome": "In Bloom",
+    "artista": "Nirvana",
+    "categoria": "Rock/Metal"
   }
 ]

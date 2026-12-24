@@ -1180,5 +1180,11 @@
     "nome": "Stairway To Heaven",
     "artista": "Led Zeppelin",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/samurai/the-ballad-of-buck-ravers",
+    "nome": "The Ballad of Buck Ravers",
+    "artista": "SAMURAI",
+    "categoria": "Rock/Metal"
   }
 ]

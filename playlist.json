@@ -1270,5 +1270,11 @@
     "nome": "In Bloom",
     "artista": "Nirvana",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/nirvana/something-in-the-way",
+    "nome": "Something In The Way",
+    "artista": "Nirvana",
+    "categoria": "Rock/Metal"
   }
 ]

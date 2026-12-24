@@ -1294,5 +1294,11 @@
     "nome": "Amanheceu",
     "artista": "Scalene",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/elis-regina-tom-jobim/aguas-de-marco",
+    "nome": "Aguas de marco",
+    "artista": "Elis Regina Tom Jobim",
+    "categoria": "MPB"
   }
 ]

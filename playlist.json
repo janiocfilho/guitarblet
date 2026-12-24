@@ -1276,5 +1276,11 @@
     "nome": "Something In The Way",
     "artista": "Nirvana",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/caetano-veloso/sozinho",
+    "nome": "Sozinho",
+    "artista": "Caetano Veloso",
+    "categoria": "MPB"
   }
 ]

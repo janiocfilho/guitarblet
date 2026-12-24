@@ -1198,5 +1198,11 @@
     "nome": "Chippin In",
     "artista": "SAMURAI",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/samurai/a-like-supreme",
+    "nome": "A Like Supreme",
+    "artista": "SAMURAI",
+    "categoria": "Rock/Metal"
   }
 ]

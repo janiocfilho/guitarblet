@@ -1252,5 +1252,11 @@
     "nome": "Teddy Picker",
     "artista": "Arctic Monkeys",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/nirvana/smells-like-teen-spirit",
+    "nome": "Smells Like Teen Spirit",
+    "artista": "Nirvana",
+    "categoria": "Rock/Metal"
   }
 ]

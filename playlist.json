@@ -1258,5 +1258,11 @@
     "nome": "Smells Like Teen Spirit",
     "artista": "Nirvana",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/nirvana/come-as-you-are",
+    "nome": "Come As You Are",
+    "artista": "Nirvana",
+    "categoria": "Rock/Metal"
   }
 ]

@@ -1300,5 +1300,11 @@
     "nome": "Aguas de marco",
     "artista": "Elis Regina Tom Jobim",
     "categoria": "MPB"
+  },
+  {
+    "pasta": "musicas/fagner/borbulhas-de-amor",
+    "nome": "Borbulhas de amor",
+    "artista": "Fagner",
+    "categoria": "MPB"
   }
 ]

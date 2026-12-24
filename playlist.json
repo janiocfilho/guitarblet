@@ -1174,5 +1174,11 @@
     "nome": "Serenata Existencialista",
     "artista": "O Grilo",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/led-zeppelin/stairway-to-heaven",
+    "nome": "Stairway To Heaven",
+    "artista": "Led Zeppelin",
+    "categoria": "Rock/Metal"
   }
 ]

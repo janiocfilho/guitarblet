@@ -1228,5 +1228,11 @@
     "nome": "Headbanger!!!",
     "artista": "BABYMETAL",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/ozzy-osbourne/crazy-train",
+    "nome": "Crazy Train",
+    "artista": "Ozzy Osbourne",
+    "categoria": "Rock/Metal"
   }
 ]

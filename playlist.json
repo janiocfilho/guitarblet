@@ -1246,5 +1246,11 @@
     "nome": "BABYMETAL - Solo Medley",
     "artista": "BABYMETAL",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/arctic-monkeys/teddy-picker",
+    "nome": "Teddy Picker",
+    "artista": "Arctic Monkeys",
+    "categoria": "Rock/Metal"
   }
 ]

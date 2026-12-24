@@ -1192,5 +1192,11 @@
     "nome": "Sunny Disposition",
     "artista": "Avenged Sevenfold",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/samurai/chippin-in",
+    "nome": "Chippin In",
+    "artista": "SAMURAI",
+    "categoria": "Rock/Metal"
   }
 ]

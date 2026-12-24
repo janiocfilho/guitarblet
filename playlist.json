@@ -1234,5 +1234,11 @@
     "nome": "Crazy Train",
     "artista": "Ozzy Osbourne",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/sorrizo-ronaldo/se-pisca-ja-era",
+    "nome": "Se Pisca Ja Era",
+    "artista": "Sorrizo Ronaldo",
+    "categoria": "Anime/Geek"
   }
 ]

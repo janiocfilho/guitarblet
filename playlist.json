@@ -1282,5 +1282,11 @@
     "nome": "Sozinho",
     "artista": "Caetano Veloso",
     "categoria": "MPB"
+  },
+  {
+    "pasta": "musicas/luiz-lins/a-musica-mais-triste-do-ano",
+    "nome": "A Musica Mais Triste do Ano",
+    "artista": "Luiz Lins",
+    "categoria": "INDIE"
   }
 ]

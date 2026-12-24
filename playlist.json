@@ -1204,5 +1204,11 @@
     "nome": "A Like Supreme",
     "artista": "SAMURAI",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/led-zeppelin/whole-lotta-love",
+    "nome": "Whole Lotta Love",
+    "artista": "Led Zeppelin",
+    "categoria": "Rock/Metal"
   }
 ]

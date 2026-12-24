@@ -1222,5 +1222,11 @@
     "nome": "Dazed and Confused",
     "artista": "Led Zeppelin",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/babymetal/headbanger",
+    "nome": "Headbanger!!!",
+    "artista": "BABYMETAL",
+    "categoria": "Rock/Metal"
   }
 ]

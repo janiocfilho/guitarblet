@@ -1288,5 +1288,11 @@
     "nome": "A Musica Mais Triste do Ano",
     "artista": "Luiz Lins",
     "categoria": "INDIE"
+  },
+  {
+    "pasta": "musicas/scalene/amanheceu",
+    "nome": "Amanheceu",
+    "artista": "Scalene",
+    "categoria": "Rock/Metal"
   }
 ]

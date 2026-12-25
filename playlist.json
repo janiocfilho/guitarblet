@@ -1354,5 +1354,11 @@
     "nome": "Hangar 18",
     "artista": "Megadeth",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/yngwie-malmsteen/baroque-and-roll",
+    "nome": "Baroque and Roll",
+    "artista": "Yngwie Malmsteen",
+    "categoria": "Rock/Metal"
   }
 ]

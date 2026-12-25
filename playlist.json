@@ -1342,5 +1342,11 @@
     "nome": "Ize Of The World",
     "artista": "The Strokes",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/babymetal/metali-feat-tom-morello",
+    "nome": "METALI!! feat. Tom Morello",
+    "artista": "BABYMETAL",
+    "categoria": "Rock/Metal"
   }
 ]

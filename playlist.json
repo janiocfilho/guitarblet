@@ -1336,5 +1336,11 @@
     "nome": "Soil",
     "artista": "System of a Down",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/the-strokes/ize-of-the-world",
+    "nome": "Ize Of The World",
+    "artista": "The Strokes",
+    "categoria": "Rock/Metal"
   }
 ]

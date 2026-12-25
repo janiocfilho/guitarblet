@@ -1318,5 +1318,11 @@
     "nome": "Canteiros",
     "artista": "Fagner",
     "categoria": "MPB"
+  },
+  {
+    "pasta": "musicas/ze-ramalho/avohai",
+    "nome": "Avohai",
+    "artista": "Ze Ramalho",
+    "categoria": "MPB"
   }
 ]

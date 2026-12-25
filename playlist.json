@@ -1306,5 +1306,11 @@
     "nome": "Borbulhas de amor",
     "artista": "Fagner",
     "categoria": "MPB"
+  },
+  {
+    "pasta": "musicas/djavan/se",
+    "nome": "Se",
+    "artista": "Djavan",
+    "categoria": "MPB"
   }
 ]

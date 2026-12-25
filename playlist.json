@@ -1312,5 +1312,11 @@
     "nome": "Se",
     "artista": "Djavan",
     "categoria": "MPB"
+  },
+  {
+    "pasta": "musicas/fagner/canteiros",
+    "nome": "Canteiros",
+    "artista": "Fagner",
+    "categoria": "MPB"
   }
 ]

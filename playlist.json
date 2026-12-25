@@ -1348,5 +1348,11 @@
     "nome": "METALI!! feat. Tom Morello",
     "artista": "BABYMETAL",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/megadeth/hangar-18",
+    "nome": "Hangar 18",
+    "artista": "Megadeth",
+    "categoria": "Rock/Metal"
   }
 ]

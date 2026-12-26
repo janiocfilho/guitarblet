@@ -1396,5 +1396,11 @@
     "nome": "Ode To The Mets",
     "artista": "The Strokes",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/the-strokes/machu-picchu",
+    "nome": "Machu Picchu",
+    "artista": "The Strokes",
+    "categoria": "Rock/Metal"
   }
 ]

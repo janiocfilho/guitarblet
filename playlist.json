@@ -1384,5 +1384,11 @@
     "nome": "Barely Legal",
     "artista": "The Strokes",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/the-strokes/i-cant-win",
+    "nome": "I Cant Win",
+    "artista": "The Strokes",
+    "categoria": "Rock/Metal"
   }
 ]

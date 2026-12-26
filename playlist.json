@@ -1390,5 +1390,11 @@
     "nome": "I Cant Win",
     "artista": "The Strokes",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/the-strokes/ode-to-the-mets",
+    "nome": "Ode To The Mets",
+    "artista": "The Strokes",
+    "categoria": "Rock/Metal"
   }
 ]

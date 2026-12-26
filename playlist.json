@@ -1402,5 +1402,11 @@
     "nome": "Machu Picchu",
     "artista": "The Strokes",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/reginaldo-rossi/meu-fracasso",
+    "nome": "Meu fracasso",
+    "artista": "Reginaldo Rossi",
+    "categoria": "Rock/Metal"
   }
 ]

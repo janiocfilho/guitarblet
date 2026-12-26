@@ -1372,5 +1372,11 @@
     "nome": "The Adults Are Talking",
     "artista": "The Strokes",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/tally-hall/taken-for-a-ride",
+    "nome": "Taken for a Ride",
+    "artista": "Tally Hall",
+    "categoria": "Rock/Metal"
   }
 ]

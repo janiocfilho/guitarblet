@@ -1366,5 +1366,11 @@
     "nome": "A Fine Day To Die",
     "artista": "Bathory",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/the-strokes/the-adults-are-talking",
+    "nome": "The Adults Are Talking",
+    "artista": "The Strokes",
+    "categoria": "Rock/Metal"
   }
 ]

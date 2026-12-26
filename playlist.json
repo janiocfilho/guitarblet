@@ -1360,5 +1360,11 @@
     "nome": "Baroque and Roll",
     "artista": "Yngwie Malmsteen",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/bathory/a-fine-day-to-die",
+    "nome": "A Fine Day To Die",
+    "artista": "Bathory",
+    "categoria": "Rock/Metal"
   }
 ]

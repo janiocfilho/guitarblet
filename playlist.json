@@ -1420,5 +1420,11 @@
     "nome": "The Court of the Crimson King",
     "artista": "King Crimson",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/king-crimson/epitaph",
+    "nome": "Epitaph",
+    "artista": "King Crimson",
+    "categoria": "Rock/Metal"
   }
 ]

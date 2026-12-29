@@ -1408,5 +1408,11 @@
     "nome": "Meu fracasso",
     "artista": "Reginaldo Rossi",
     "categoria": "MPB"
+  },
+  {
+    "pasta": "musicas/malice-mizer/aegen",
+    "nome": "Aegen",
+    "artista": "Malice Mizer",
+    "categoria": "Rock/Metal"
   }
 ]

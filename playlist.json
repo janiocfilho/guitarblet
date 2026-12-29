@@ -1414,5 +1414,11 @@
     "nome": "Aegen",
     "artista": "Malice Mizer",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/king-crimson/the-court-of-the-crimson-king",
+    "nome": "The Court of the Crimson King",
+    "artista": "King Crimson",
+    "categoria": "Rock/Metal"
   }
 ]

@@ -1432,5 +1432,11 @@
     "nome": "Moonchild",
     "artista": "King Crimson",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/king-crimson/i-talk-to-the-wind",
+    "nome": "I Talk To The Wind",
+    "artista": "King Crimson",
+    "categoria": "Rock/Metal"
   }
 ]

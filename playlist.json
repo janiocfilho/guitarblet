@@ -1426,5 +1426,11 @@
     "nome": "Epitaph",
     "artista": "King Crimson",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/king-crimson/moonchild",
+    "nome": "Moonchild",
+    "artista": "King Crimson",
+    "categoria": "Rock/Metal"
   }
 ]

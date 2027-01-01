@@ -1444,5 +1444,11 @@
     "nome": "Gimme Chocolate!!",
     "artista": "BABYMETAL",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/armandinho/brasileirinho",
+    "nome": "Brasileirinho",
+    "artista": "Armandinho",
+    "categoria": "MPB"
   }
 ]

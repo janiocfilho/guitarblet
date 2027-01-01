@@ -1438,5 +1438,11 @@
     "nome": "I Talk To The Wind",
     "artista": "King Crimson",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/babymetal/gimme-chocolate",
+    "nome": "Gimme Chocolate!!",
+    "artista": "BABYMETAL",
+    "categoria": "Rock/Metal"
   }
 ]
